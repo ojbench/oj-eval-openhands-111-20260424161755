@@ -1,0 +1,6 @@
+test_program
+test_input.txt
+main.cpp
+*.o
+*.out
+a.out
